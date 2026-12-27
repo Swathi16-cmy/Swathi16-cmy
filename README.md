@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://balaswathi-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-balaswathi--portfolio.vercel.app-6366F1?logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/balaswathi/"><img src="https://img.shields.io/badge/LinkedIn-balaswathi-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:swathibala16@gmail.com"><img src="https://img.shields.io/badge/Email-swathibala16%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email"></a>
 </p>
