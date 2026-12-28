@@ -42,7 +42,7 @@
 
 ### Featured project
 
-**[AI Proposal Writer](https://github.com/Swathi16-cmy/ai-proposal-writer)**: a FastAPI and React app that turns client and project details into an AI-written, ten-section proposal, with JWT auth, version history, an approval step and PDF export. Tested with pytest and GitHub Actions.
+**[AI Proposal Writer](https://github.com/Swathi16-cmy/ai-proposal-writer)**: a FastAPI and React app that turns client and project details into an AI-written, ten-section proposal, with JWT auth, version history, an approval step and PDF export. Tested with pytest and GitHub Actions. **[Live demo](https://ai-proposal-writer-wocl.onrender.com)**
 
 ---
 
